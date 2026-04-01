@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-family: "poppins"; */
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+}
+
+.page_404 {
+    padding: 40px 0;
+    background: #fff;
+    font-family: 'Poppins';
+}
+
+.page_404 img {
+    width: 100%;
+}
+
+.four_zero_four_bg {
+    background: url('404-background.gif');
+    height: 400px;
+    background-position: center;
+}
+
+h1 {
+    font-size: 80px;
+    text-transform: capitalize;
+}
+
+h3 {
+    font-size: 80px;
+    font-weight: bold !important;
+    text-transform: capitalize;
+}
+
+a {
+    font-size: large;
+}
+
+a i {
+    font-size: large;
+    padding-right: 5px;
+}
+
+/* --- THE FIX STARTS HERE --- */
+
+/* Target the link and the visited state together */
+a, 
+a:visited {
+    color: #fff !important;         /* Forces white text even after clicking */
+    text-decoration: none !important; /* Removes underline permanently */
+    padding: 10px 20px;
+    background: #0A66C2;
+    border: 2px solid #0A66C2;
+    display: inline-block;
+    border-radius: 10px;
+    text-transform: capitalize;
+    transition: all 0.3s ease-out;  /* Using ease-out for a snappier feel */
+}
+
+/* Ensure no underline or blue color on hover */
+a:hover, 
+a:focus, 
+a:active {
+    text-decoration: none !important;
+    color: #0A66C2 !important;      /* Text turns green on hover */
+    background: #fff;
+    border: 2px solid #0A66C2;
+    transform: translateY(-3px);
+}
+
+/* This forces the button to look 'normal' even after you click it */
+a:active, 
+a:focus {
+    background-color: #0A66C2 !important; /* Back to green */
+    color: #fff !important;               /* Back to white */
+    transform: translateY(0) !important;  /* Remove the hover 'lift' */
+    outline: none !important;             /* Removes the thin blue browser border */
+    box-shadow: none !important;
+}
+
+/* Ensure the hover still works when you mouse over it again later */
+a:hover {
+    background: #fff !important;
+    color: #0A66C2 !important;
+    transform: translateY(-3px) !important;
+}
+
+/* --- THE FIX ENDS HERE --- */
+
+p {
+    text-transform: capitalize;
+    margin-bottom: 20px;
+    font-size: x-large;
+}
+
+.content_box_404 {
+    margin-top: -50px;
+}
